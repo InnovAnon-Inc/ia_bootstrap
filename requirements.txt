@@ -1,0 +1,5 @@
+tomllib
+dotenv
+Cython
+setuptools
+setproctitle
